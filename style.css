@@ -23,8 +23,16 @@ h1 { margin: 0; font-size: clamp(3.1rem, 8vw, 6.2rem); line-height: 1; letter-sp
 
 .demos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
+}
+
+@media (max-width: 1050px) {
+  .demos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .demos { grid-template-columns: minmax(0, 1fr); }
 }
 
 .demo {
